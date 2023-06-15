@@ -28,7 +28,7 @@ Let's go compile!
 # Compiling
 So, we need to use the pyinstaller module to compile the app.
 
-Repeat the Command Prompt section but don't install anything, just put "pyinstaller --w --onefile --icon=icon.png app.py"
+Repeat the Command Prompt section but don't install anything, just type "cd " with the directory to DownloadTube! After, put "pyinstaller --w --onefile --icon=icon.png app.py"
 
 Now it should start compiling in the folder "dist". Now you have the special DownloadTube!
 
