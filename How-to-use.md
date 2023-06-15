@@ -11,9 +11,13 @@ After that, you should see an app.exe with a folder called "test_videos".
 
 ![bandicam 2023-06-14 21-02-23-932](https://github.com/bagoflays/DownloadTube/assets/108637656/e0bac6ae-4304-4820-97d8-25ba71e53ab6)
 
+# Opening
+
 Open app.exe. you should get this window.
 
 ![bandicam 2023-06-14 21-04-10-089](https://github.com/bagoflays/DownloadTube/assets/108637656/970c6c93-d797-44d4-ac3c-d231efb048d4)
+
+# Adding the stuff
 
 After, you can click the "Select Directory" to pick the directory for putting the youtube video in.
 
@@ -31,6 +35,8 @@ After this, You can pick your youtube link.
 You should get this:
 
 ![bandicam 2023-06-14 21-12-51-252](https://github.com/bagoflays/DownloadTube/assets/108637656/fa1d71c8-e177-48bb-a46b-7009b3d2efd1)
+
+# Finding the video
 
 After this, you should go check the file directory for videos. Find your video with your video's file name.
 
