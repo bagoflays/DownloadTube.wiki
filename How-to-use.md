@@ -2,6 +2,8 @@ Welcome to the DownloadTube wiki!
 
 We will show you how to convert your first youtube video.
 
+Watch this video if you don't want to see all this: https://youtu.be/fC4HPKxht88
+
 # Downloading
 So first we are gonna download the app from <a href="https://github.com/bagoflays/DownloadTube/releases/download/release/dist.zip">here</a>.
 
